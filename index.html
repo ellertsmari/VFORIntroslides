@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velkomin í Vefforritun II</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="slideshow.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="slideshow-container">
+        <!-- Slide 1: Welcome -->
+        <div class="slide active" id="slide-1">
+            <div class="content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="Vefforritun II">Vefforritun II</h1>
+                </div>
+                <h2>Tækniskólinn 2026</h2>
+                <p>Velkomin í áfangann!</p>
+                <div class="controls-hint">
+                    <span class="key">←</span> <span class="key">→</span> til að fletta
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Kynning -->
+        <div class="slide" id="slide-2">
+            <div class="content">
+                <h2>Hver er ég?</h2>
+                <div class="intro-grid">
+                    <div class="intro-image">
+                        <img src="me.jpg" alt="Ellert Smári Kristbergsson">
+                    </div>
+                    <div class="intro-text">
+                        <h3>Ellert Smári Kristbergsson</h3>
+                        <p>Kennari og vefforritari</p>
+                        <ul class="feature-list" style="font-size: 1.2rem;">
+                            <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span> Brenn fyrir vefþróun og hreinum kóða.</li>
+                            <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg></span> Kennari við Vefskólann í yfir 10 ár.</li>
+                            <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span> Alltaf tilbúinn að spjalla um tækni og lausnir.</li>
+                            <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span> Markmiðið: Að þið farið héðan sem öruggir verktakar.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Um Áfangann -->
+        <div class="slide" id="slide-3">
+            <div class="content">
+                <h2>Um Áfangann</h2>
+                <ul class="feature-list">
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></span> <strong>Atvinnulífið</strong> – Nálgun líkt og í íslenskum fyrirtækjum.</li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></span> <strong>React & NextJS</strong> – Nútíma vefþróun.</li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></span> <strong>GitHub Teymisvinna</strong> – Branches og Pull Requests.</li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg></span> <strong>Verkefnadifið</strong> – Hópa- og einstaklingsverkefni.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 4: Námsefni -->
+        <div class="slide" id="slide-4">
+            <div class="content">
+                <h2>Námsefni</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Vinnuflæði</h3>
+                        <p>Git, GitHub, Hópvinna</p>
+                    </div>
+                    <div class="card">
+                        <h3>Hugmyndavinna</h3>
+                        <p>Hönnunarhugsun, Prótótýpur</p>
+                    </div>
+                    <div class="card">
+                        <h3>Vefþróun</h3>
+                        <p>CSS, JS, Rammar (Frameworks)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Verkefni -->
+        <div class="slide" id="slide-5">
+            <div class="content">
+                <h2>Verkefni annarinnar</h2>
+                <div class="timeline" style="max-height: 60vh; overflow-y: auto; padding-right: 1rem;">
+                    <div class="timeline-item">
+                        <span class="percent">10%</span>
+                        <span class="desc">V1: Hópavinnuferlið (Vika 2)</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">10%</span>
+                        <span class="desc">V2: Einstaklingstól (Vika 3)</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="percent">10%</span>
+                        <span class="desc">V3: Hönnunarsprettur (Vika 4)</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="percent">10%</span>
+                        <span class="desc">V4: MVP - Minimum Viable Product (Vika 5)</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="percent">10%</span>
+                        <span class="desc">V5: CORS / Bakendi & Framendi (Vika 6)</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">15%</span>
+                        <span class="desc">Kynning 1 (Vika 7)</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="percent">10%</span>
+                        <span class="desc">V6: Fínpússun (Vika 8)</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">25%</span>
+                        <span class="desc">Lokaverkefni Kynning (Vika 9)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Tæknistakkur -->
+        <div class="slide" id="slide-6">
+            <div class="content">
+                <h2>Tæknistakkurinn</h2>
+                <div class="tech-cloud">
+                    <span class="tag">React</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">GitHub Actions</span>
+                    <span class="tag">Pull Requests</span>
+                    <span class="tag">Agile</span>
+                    <span class="tag">CSS Modules</span>
+                    <span class="tag">Node.js</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Good Luck -->
+        <div class="slide" id="slide-7">
+            <div class="content">
+                <h1>Gangi ykkur vel!</h1>
+                <p>Hlökkum til að sjá hvað þið smíðið.</p>
+                <button id="restart-btn" class="btn">Byrja aftur</button>
+            </div>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="slide-nav">
+            <button id="prev-btn" aria-label="Fyrri glæra">❮</button>
+            <div class="slide-counter"><span id="current-slide">1</span> / <span id="total-slides">7</span></div>
+            <button id="next-btn" aria-label="Næsta glæra">❯</button>
+        </div>
+    </div>
+
+    <script src="slideshow.js"></script>
+</body>
+</html>
